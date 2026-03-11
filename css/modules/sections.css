@@ -1,0 +1,62 @@
+/**
+ * Section Styles
+ * Section titles, parallax, and content groups
+ */
+
+.content-group-greeting {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.content-group-about {
+    padding-bottom: 35px;
+}
+
+.parallax-container {
+    min-height: 450px;
+    line-height: 0;
+    height: auto;
+    color: rgba(239, 239, 239, 0.95);
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.parallax-container .section {
+    width: 100%;
+}
+
+.section-title {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    float: none;
+    z-index: auto;
+    width: auto;
+    height: auto;
+    position: static;
+    cursor: default;
+    margin: 0;
+    padding: 10px;
+    overflow: visible;
+    border: none;
+    -webkit-border-radius: 0;
+    border-radius: 0;
+    font: normal 48px/normal "Warnes", Helvetica, sans-serif;
+    color: rgba(255, 255, 255, 1);
+    text-decoration: normal;
+    text-align: center;
+    -o-text-overflow: clip;
+    text-overflow: clip;
+    white-space: pre;
+    background: none;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.7), 0 0 25px rgba(0, 210, 230, 0.5), 0 0 50px rgba(0, 180, 200, 0.3);
+    -webkit-transition: all 200ms cubic-bezier(0.42, 0, 0.58, 1);
+    -moz-transition: all 200ms cubic-bezier(0.42, 0, 0.58, 1);
+    -o-transition: all 200ms cubic-bezier(0.42, 0, 0.58, 1);
+    transition: all 200ms cubic-bezier(0.42, 0, 0.58, 1);
+    -webkit-transform: none;
+    transform: none;
+    -webkit-transform-origin: 50% 50% 0;
+    transform-origin: 50% 50% 0;
+}

@@ -1,0 +1,136 @@
+/**
+ * Card Styles
+ * Materialize card and collapsible overrides
+ */
+
+.collapsible-body p {
+    margin: 0;
+    padding: 1rem;
+    color: rgba(239, 239, 239, 0.85);
+}
+
+.collapsible-header {
+    position: relative;
+    min-height: 12rem;
+    line-height: 4rem;
+    background-color: transparent;
+    border-bottom: 0;
+}
+
+.collapsible-header em {
+    color: rgba(239, 239, 239, 0.7);
+}
+
+.collapsible-body {
+    border: none;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+
+.collapsible {
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+.label-date {
+    position: absolute;
+    bottom: 0;
+}
+
+.card-content {
+    background-color: rgba(0, 0, 0, .7);
+}
+
+.collection {
+    border-radius: 16px;
+    border: 1px solid rgba(221, 221, 221, 0.2) !important;
+}
+
+.collection .collection-item {
+    border-radius: 5px;
+    border: 1px solid rgba(221, 221, 221, 0.1) !important;
+}
+
+.collection .collection-header img {
+    -webkit-filter: drop-shadow(4px 4px 10px gray);
+    filter: drop-shadow(4px 4px 10px gray);
+}
+
+.collection .collection-item.avatar .circle {
+    -webkit-filter: drop-shadow(5px 5px 5px gray) invert(90%);
+    filter: drop-shadow(5px 5px 5px gray) invert(90%);
+}
+
+.collection .collection-item.avatar p {
+    color: rgba(239, 239, 239, 0.7);
+}
+
+.kk-card-image {
+    border-radius: 50% !important;
+    padding: 10px;
+}
+
+/* Nested collapsibles (for year sections within experience) */
+.nested-collapsible {
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    margin: 0;
+}
+
+.nested-collapsible > li {
+    background-color: transparent;
+    border-radius: 0;
+    margin-bottom: 0;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nested-collapsible > li:last-child {
+    border-bottom: none;
+}
+
+.nested-collapsible .collapsible-header {
+    min-height: auto;
+    line-height: 1.4rem;
+    padding: 0rem 0.7rem;
+    background-color: transparent;
+    border-radius: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.1rem;
+    cursor: pointer;
+}
+
+.nested-collapsible .collapsible-header:hover {
+    background-color: transparent;
+}
+
+.nested-collapsible .collapsible-header i.material-icons {
+    color: rgba(239, 239, 239, 0.7);
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+.nested-collapsible > li.active > .collapsible-header i.material-icons {
+    transform: rotate(180deg);
+}
+
+.nested-collapsible .collapsible-header strong {
+    color: rgba(239, 239, 239, 0.85);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.nested-collapsible .collapsible-body {
+    padding: 0 0 0 1.5rem;
+    background-color: transparent;
+}
+
+.nested-collapsible .collapsible-body p {
+    padding: 0.3rem 0 0.8rem 0;
+    margin: 0;
+    line-height: 1.6;
+}

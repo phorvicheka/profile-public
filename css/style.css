@@ -1,0 +1,29 @@
+/**
+ * Main Stylesheet - Imports all CSS modules
+ *
+ * This file aggregates all modular CSS files.
+ * Each module handles a specific component or feature.
+ *
+ * Module Structure:
+ * - base.css: Body, typography, utility classes
+ * - scrollbar.css: OverlayScrollbars customization
+ * - loading.css: Loading screen and animations
+ * - nav.css: Navigation and side nav styles
+ * - buttons.css: Email, CV, scroll buttons
+ * - technical.css: Tech cards, grid, tooltips
+ * - cards.css: Materialize card/collapsible overrides
+ * - modal.css: PDF modal viewer
+ * - sections.css: Section titles, parallax
+ * - responsive.css: All media queries
+ */
+
+@import url('./modules/base.css');
+@import url('./modules/scrollbar.css');
+@import url('./modules/loading.css');
+@import url('./modules/nav.css');
+@import url('./modules/buttons.css');
+@import url('./modules/technical.css');
+@import url('./modules/cards.css');
+@import url('./modules/modal.css');
+@import url('./modules/sections.css');
+@import url('./modules/responsive.css');

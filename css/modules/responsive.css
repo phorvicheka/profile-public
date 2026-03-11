@@ -1,0 +1,119 @@
+/**
+ * Responsive Styles
+ * All media queries consolidated
+ */
+
+/* Ensure tooltip doesn't get cut off at screen edges */
+@media (max-width: 768px) {
+    .tech-details {
+        width: 180px;
+        left: 50%;
+        transform: translateX(-50%) translateY(10px);
+    }
+
+    .tech-item:first-child .tech-details {
+        left: 0;
+        transform: translateY(10px);
+    }
+
+    .tech-item:first-child:hover .tech-details {
+        transform: translateY(0);
+    }
+
+    .tech-item:last-child .tech-details {
+        left: auto;
+        right: 0;
+        transform: translateY(10px);
+    }
+
+    .tech-item:last-child:hover .tech-details {
+        transform: translateY(0);
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+
+    .tech-grid {
+        grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+    }
+}
+
+/* iPhone5 */
+@media only screen and (min-width: 320px) {
+    .parallax-container {
+        min-height: 750px;
+    }
+
+    .card-title {
+        width: 160px;
+    }
+
+    .card-title h5,
+    .card-title1 h5 {
+        font-size: 18px;
+    }
+
+    .card-title1 {
+        width: 140px;
+    }
+}
+
+/* Galaxy S5 */
+@media only screen and (min-width: 360px) {
+    .parallax-container {
+        min-height: 670px;
+    }
+
+    .section-title {
+        font: normal 28px/normal "Warnes", Helvetica, sans-serif;
+    }
+}
+
+/* iPhone6 */
+@media only screen and (min-width: 375px) {
+    .parallax-container {
+        min-height: 650px;
+    }
+}
+
+/* Nexus 5x, Nexus 6P, iPhone6 Plus */
+@media only screen and (min-width: 412px) {
+    .parallax-container {
+        min-height: 620px;
+    }
+}
+
+/* iPad */
+@media only screen and (min-width: 768px) {
+    .parallax-container {
+        min-height: 450px;
+    }
+
+    .section-title {
+        font: normal 43px/normal "Warnes", Helvetica, sans-serif;
+    }
+}
+
+@media only screen and (min-width: 992px) {
+    .parallax-container {
+        min-height: 400px;
+    }
+
+    .parallax-container .section {
+        width: 100%;
+    }
+
+    .card-title {
+        width: 230px;
+    }
+
+    .card-title h5,
+    .card-title1 h5 {
+        font-size: 20px;
+    }
+
+    .card-title1 {
+        width: 210px;
+    }
+}

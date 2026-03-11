@@ -1,0 +1,42 @@
+/**
+ * Navigation Styles
+ * Dark mode navigation and side nav overrides
+ */
+
+nav ul a,
+nav .brand-logo {
+    color: rgb(77, 77, 77);
+    filter: grayscale(100%);
+    font-weight: bold;
+}
+
+nav.dark {
+    background-color: #000;
+    color: #fff;
+}
+
+nav.dark .brand-logo img {
+    filter: invert(1);
+}
+
+nav.dark ul li a {
+    color: #fff;
+}
+
+nav.dark .button-collapse i {
+    color: orange;
+}
+
+.side-nav {
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(1.7px);
+    -webkit-backdrop-filter: blur(1.7px);
+}
+
+.side-nav li {
+    border-top: 1px solid orange;
+}
+
+.button-collapse {
+    color: #26a69a;
+}

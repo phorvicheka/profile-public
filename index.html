@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-overlayscrollbars-initialize>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHOR - Software Engineer</title>
+    <link rel="shortcut icon" type="image/png" href="./images/favicon.ico">
+
+    <!-- CSS -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="./css/materialize.css" type="text/css" rel="stylesheet">
+    <link href="./css/style.css" type="text/css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="./fancybox-2.1.7/source/jquery.fancybox.css?v=2.1.5" media="screen">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/overlayscrollbars/2.10.0/styles/overlayscrollbars.min.css" integrity="sha512-LJPmNwX2gc0MasqB7LmhaaAdEcB484xA8STRs2Bke2qTDxl1hqKk6xbRxa4SnktZaBkS42IManLbrjXONu7LPQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- OverlayScrollbars JS (must load before body content for initialize attribute) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/overlayscrollbars/2.10.0/browser/overlayscrollbars.browser.es5.min.js" integrity="sha512-J4heIsqx0M6WjVJAzCeXvblr0OR170o2IcaEk3IGt1l4fEO6FtfM3LaCm/Kj2OOaIDkW8Q2+f71IkoSPD2QWNg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+
+<body data-overlayscrollbars-initialize>
+
+    <!-- Loading Screen (kept inline for immediate display) -->
+    <div id="loading-screen" class="loading-screen">
+        <img src="./images/logo.svg" alt="Logo" class="logo" />
+    </div>
+
+    <!-- Main Content Container - Sections will be injected here -->
+    <div id="app-container">
+        <!-- nav.html will be injected here -->
+        <!-- hero.html will be injected here -->
+        <!-- technical.html will be injected here -->
+        <!-- academic.html will be injected here -->
+        <!-- experience.html will be injected here -->
+        <!-- about.html will be injected here -->
+        <!-- contact.html will be injected here -->
+    </div>
+
+    <!-- Utilities Container - For elements that need to be outside main flow -->
+    <div id="utilities-container">
+        <!-- utilities.html will be injected here (scroll button, modal) -->
+    </div>
+
+    <!-- Tooltip container for tech skills -->
+    <div class="tooltip-container"></div>
+
+    <!-- Vendor Libraries -->
+    <script src="./js/vendor/jquery-2.1.4.min.js"></script>
+    <script src="./js/vendor/materialize.js"></script>
+    <script src="./fancybox-2.1.7/source/jquery.fancybox.pack.js?v=2.1.5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!-- Application Modules -->
+    <script src="./js/modules/loader.js"></script>
+    <script src="./js/modules/scrollbars.js"></script>
+    <script src="./js/modules/materialize-init.js"></script>
+    <script src="./js/modules/typed-effects.js"></script>
+    <script src="./js/modules/duration-calc.js"></script>
+    <script src="./js/modules/tooltips.js"></script>
+    <script src="./js/modules/pdf-modal.js"></script>
+    <script src="./js/modules/fancybox-init.js"></script>
+    <script src="./js/modules/scroll-top.js"></script>
+
+    <!-- Main Initialization -->
+    <script src="./js/init.js"></script>
+</body>
+
+</html>
