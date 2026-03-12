@@ -26,8 +26,6 @@
     const experienceSubSections = [
         // 2023-Present: CONNECTED-IN
         { name: 'south-korea/connected-in', target: '#experiences-container', method: 'append' },
-        // 2023-2024: Yonsei Instructors
-        { name: 'south-korea/yonsei-instructors', target: '#experiences-container', method: 'append' },
         // 2020-2023: Yonsei Researcher
         { name: 'south-korea/yonsei-researcher', target: '#experiences-container', method: 'append' },
         // 2018-2019: Tessi (France)
@@ -46,6 +44,8 @@
         { name: 'france/tesa', target: '#experiences-container', method: 'append' },
         // 2008-2010: Mobile internships (Cambodia)
         { name: 'cambodia/mobile-internships', target: '#experiences-container', method: 'append' },
+        // 2023-2024: Yonsei Instructors (non-IT role, moved to Others)
+        { name: 'south-korea/yonsei-instructors', target: '#others-container', method: 'append' },
         // 2018: Community (hackathons, speaking, volunteering) - stays in Others section
         { name: 'cambodia/community', target: '#others-container', method: 'append' }
     ];

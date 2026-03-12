@@ -10,6 +10,7 @@
 
 .parallax img {
     min-width: 102%;
+    min-height: 102%;
 }
 
 body {

@@ -71,6 +71,51 @@
     padding: 10px;
 }
 
+/* Others section collapsible */
+.others-collapsible {
+    background-color: transparent;
+    border-radius: 16px;
+    box-shadow: none;
+    margin: 0.5rem 0 1rem 0;
+}
+
+.others-collapsible > li {
+    background-color: transparent;
+    border: none !important;
+}
+
+.others-collapsible-header {
+    min-height: auto;
+    line-height: normal;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-bottom: none;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    padding: 0.75rem 1rem;
+}
+
+.others-collapsible-header:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.others-collapsible-header i.material-icons {
+    font-size: 1.8rem;
+    transition: transform 0.3s ease;
+}
+
+.others-collapsible > li.active > .others-collapsible-header i.material-icons {
+    transform: rotate(180deg);
+}
+
+.others-collapsible-body {
+    background-color: transparent;
+    padding: 0;
+}
+
 /* Nested collapsibles (for year sections within experience) */
 .nested-collapsible {
     background-color: transparent;
@@ -133,4 +178,11 @@
     padding: 0.3rem 0 0.8rem 0;
     margin: 0;
     line-height: 1.6;
+}
+
+.country-flag {
+    width: 20px;
+    height: 14px;
+    vertical-align: middle;
+    margin-left: 4px;
 }

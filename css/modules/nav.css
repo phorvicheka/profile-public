@@ -13,7 +13,9 @@ nav .brand-logo {
 nav.dark {
     background-color: #000;
     color: #fff;
+    box-shadow: none;
 }
+
 
 nav.dark .brand-logo img {
     filter: invert(1);

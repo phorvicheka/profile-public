@@ -12,7 +12,7 @@
                             </i>
                         </span>
                         <br>
-                        <em>Yonsei University - Wonju, South Korea</em>
+                        <em>Yonsei University - Wonju, South Korea <img src="./images/flags/kr.svg" alt="South Korea" class="country-flag"></em>
                     </p>
                     <p class="label-date">
                         September 2020 - February 2023
@@ -20,56 +20,77 @@
                 </div>
             </div>
             <div class="collapsible-body">
-                <p>
-                    <i class="tiny material-icons">star</i><strong>Project NugaBest (Massage
-                        machine tablet app):</strong><br>
-                    &#8226; Developed Android tablet (host mode controller app) and
-                    cross-platform reservation apps using React Native web view component.
-                    <br><br>
-                    <i class="tiny material-icons">star</i> <strong>Project Korean In-Depth
-                        Accident Study Database (KIDAS):</strong><br>
-                    &#8226; Developed Android apps using Android Jetpack and Android compose,
-                    designed mockups using framer, and implemented fake API JWT server using
-                    Express.js and Json server.
-                    <br><br>
-                    <i class="tiny material-icons">star</i> <strong>Project Flutter
-                        Base/Template app:</strong><br>
-                    &#8226; Constructed a Flutter base project adhering to MVVM architecture and
-                    integrating widely recommended or flutter favorite packages.
-                    <br><br>
-                    <i class="tiny material-icons">star</i> <strong>Project CDM Recommendation
-                        System (CDM-RS):</strong><br>
-                    &#8226; Created base/boilerplate ReactJS web app for CDM-RS using React.js,
-                    RTK, Material-UI, react-redux, redux-saga, and react-quill, etc.
-                    <br><br>
-                    <i class="tiny material-icons">star</i> <strong>Project Social Review
-                        Automation(SRA) and Social Network Analysis (SNA):</strong><br>
-                    &#8226; Developed desktop or project PDF annotation and topic modeling with
-                    BERTopic using Electron and React.js;<br>
-                    &#8226; Created a Chrome extension app for manual data collection from the
-                    web;<br>
-                    &#8226; Employed Cypress.io for web scraping;<br>
-                    &#8226; Created node cli: pdf2png-node-cli,
-                    extract-pdf-text-by-coord-node-cli;<br>
-                    &#8226; Used TensorFlow hub object detection for detecting sections of
-                    thesis PDF files;<br>
-                    &#8226; Conducted social network analysis using Scikit-Learn TFIDF,
-                    NetworkX, Graphistry, topic modeling BERTopic, and word cloud.
-                    <br><br>
-                    <i class="tiny material-icons">star</i> <strong>Other Projects:</strong><br>
-                    &#8226; Conducted website security inspections using Fidlernet and
-                    SonarQube;<br>
-                    &#8226; Implemented image matching and shape outline prediction using
-                    py-opencv and image-similarity-measures, etc.;<br>
-                    &#8226; Improved uroflow desktop app using C# .Net Framework;<br>
-                    &#8226; Created desktop app using Electron and React.js for ABR peak
-                    detector.
+                <!-- Nested collapsibles for year sections -->
+                <ul class="collapsible nested-collapsible" data-collapsible="expandable">
+                    <!-- 2022-2023 - Mobile & Cross-Platform Development (expanded by default) -->
+                    <li class="active">
+                        <div class="collapsible-header">
+                            <i class="material-icons">expand_more</i>
+                            <strong>2022–2023 – Mobile &amp; Cross-Platform Development</strong>
+                        </div>
+                        <div class="collapsible-body">
+                            <p>
+                                <i class="tiny material-icons">star</i>
+                                <strong>NugaBest N7 (Massage Machine Tablet App)</strong><br>
+                                &#8226; Developed Android tablet host-mode controller app for NugaBest massage devices<br>
+                                &#8226; Built cross-platform reservation apps using React Native with web view integration
+                                <br><br>
 
+                                <i class="tiny material-icons">star</i>
+                                <strong>Korean In-Depth Accident Study Database (KIDAS)</strong><br>
+                                &#8226; Built Android apps using Jetpack and Jetpack Compose for field data collection<br>
+                                &#8226; Designed UI mockups in Framer and implemented mock JWT API server with Express.js and JSON Server
+                                <br><br>
+
+                                <i class="tiny material-icons">star</i>
+                                <strong>Flutter Base/Template Project</strong><br>
+                                &#8226; Architected a reusable Flutter starter project following MVVM architecture with widely recommended packages
+                                <br><br>
+
+                                <i class="tiny material-icons">star</i>
+                                <strong>FastAPI Base Template</strong><br>
+                                &#8226; Built reusable FastAPI project template integrating AI models (BERTopic, Haystack, Hugging Face) with Poetry, Docker, and Docker Compose
+                            </p>
+                        </div>
+                    </li>
+                    <!-- 2020-2022 - Research Automation & Data Analysis -->
+                    <li>
+                        <div class="collapsible-header">
+                            <i class="material-icons">expand_more</i>
+                            <strong>2020–2022 – Research Automation &amp; Data Analysis</strong>
+                        </div>
+                        <div class="collapsible-body">
+                            <p>
+                                <i class="tiny material-icons">star</i>
+                                <strong>Social Review Automation (SRA) &amp; Social Network Analysis (SNA)</strong><br>
+                                &#8226; Developed desktop PDF annotation and topic modeling app with BERTopic using Electron and React.js<br>
+                                &#8226; Created Chrome extension for manual web data collection and used Cypress.io for automated scraping<br>
+                                &#8226; Built Node CLI tools: pdf2png-node-cli, extract-pdf-text-by-coord-node-cli<br>
+                                &#8226; Applied TensorFlow Hub object detection to identify sections within thesis PDF files<br>
+                                &#8226; Performed social network analysis using Scikit-Learn TF-IDF, NetworkX, Graphistry, BERTopic topic modeling, and word cloud visualization
+                                <br><br>
+
+                                <i class="tiny material-icons">star</i>
+                                <strong>CDM Recommendation System (CDM-RS)</strong><br>
+                                &#8226; Created ReactJS web app with RTK, Material-UI, Redux-Saga, and React-Quill for clinical decision-making recommendations
+                                <br><br>
+
+                                <i class="tiny material-icons">star</i>
+                                <strong>Other Projects</strong><br>
+                                &#8226; Conducted website security inspections using Fiddler and SonarQube<br>
+                                &#8226; Implemented image matching and shape outline prediction using OpenCV and image-similarity-measures<br>
+                                &#8226; Improved uroflow desktop app using C# .NET Framework<br>
+                                &#8226; Created ABR peak detector desktop app using Electron and React.js
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+                <p>
                     <!-- Divider -->
                     <span class="divider"></span>
                     <!-- PDF Link -->
                     <a class="pdf-link"
-                        href="./docs/certifications/employments/재직증명서 2020-11~2023-04- Employment certificate (Yonsei).pdf"
+                        href="./docs/certifications/employments/employment-certificate-yonsei-2020-2023.pdf"
                         title="Employment Certification" target="_blank">
                         Employment Certification
                     </a>
